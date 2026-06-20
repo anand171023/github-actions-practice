@@ -1,3 +1,3 @@
 Github Action Practice.
 
-1. WorkFlow : Create folder `github\workflows`
+1. WorkFlow : Create folder `.github/workflows`
